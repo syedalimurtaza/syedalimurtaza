@@ -2,7 +2,7 @@
 
 Hey, I’m Syed.
 
-I’m a product designer, current making AI things at Mal.
+I’m a product designer, currently building AI products at Mal.
 
-More about me → https://syedali.me/
-[linkedin/in/syed-ali-murtaza](https://www.linkedin.com/in/syed-ali-murtaza) on Linkedin
+[More about me →](https://syedali.me/)  
+[LinkedIn](https://www.linkedin.com/in/syed-ali-murtaza)
